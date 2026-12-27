@@ -1,0 +1,7 @@
+{
+  "required": false,
+  "package": "donutstream.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["GlassPlayerMixin", "SmoothTypingMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

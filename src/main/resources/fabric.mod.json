@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "donutstream",
+  "version": "1.0.0",
+  "name": "Donut Stream Tracker",
+  "description": "Payment log and held-item auction timer for streaming.",
+  "environment": "client",
+  "mixins": ["donutstream.mixins.json"],
+  "entrypoints": { "client": ["donutstream.DonutStream"] },
+  "depends": { "minecraft": "~26.4", "fabricloader": ">=0.20.0", "fabric-api": "*" }
+}
