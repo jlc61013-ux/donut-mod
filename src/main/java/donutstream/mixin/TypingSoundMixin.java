@@ -20,6 +20,6 @@ public abstract class TypingSoundMixin {
         if (!DonutStream.typingSounds || text.isEmpty() || !(mc.gui.screen() instanceof ChatScreen)) return;
         // Small random pitch change so it sounds less robotic.
         float pitch = 1.6f + (float) Math.random() * 0.3f;
-        mc.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK.value(), pitch, 0.25f));
+        mc.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK, pitch, 0.25f));
     }
 }
