@@ -12,6 +12,7 @@ import net.minecraft.network.chat.Component;
 public final class DonutStream implements ClientModInitializer {
     public static boolean glass = true;
     public static boolean smoothTyping = true;
+    public static boolean typingSounds = true;
     private boolean shockwave = true;
     private boolean airborne;
     private double peakY;
@@ -35,6 +36,11 @@ public final class DonutStream implements ClientModInitializer {
             root.then(ClientCommands.literal("smooth").executes(c -> {
                 smoothTyping = !smoothTyping;
                 say("Smooth typing " + (smoothTyping ? "on" : "off"));
+                return 1;
+            }));
+            root.then(ClientCommands.literal("sounds").executes(c -> {
+                typingSounds = !typingSounds;
+                say("Typing sounds " + (typingSounds ? "on" : "off"));
                 return 1;
             }));
             dispatcher.register(root);

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "donutstream",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "name": "Donut Extras",
   "description": "Glass player, smooth typing and fall shockwave.",
   "environment": "client",
