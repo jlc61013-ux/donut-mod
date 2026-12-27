@@ -118,7 +118,7 @@ public final class DonutStream implements ClientModInitializer {
         LevelRenderEvents.BEFORE_GIZMOS.register(context -> drawOutline());
 
         HudElementRegistry.addLast(Identifier.fromNamespaceAndPath("donutstream", "overlay"),
-                (graphics, delta) -> draw(graphics));
+                graphics -> draw(graphics));
     }
 
     private void drawOutline() {
